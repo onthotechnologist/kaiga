@@ -14,3 +14,4 @@ has_children: true
 - [Взгляды]({% link mir/kayga-o-mire/vzglyady.md %}) - о Взглядах: верованиях народов Кайги
 - [Хладное, кровное, златное]({% link mir/kayga-o-mire/khladnoe-krovnoe-zlatnoe.md %}) - о трёх субстанциях Слова и кайгийской экономике обмена
 - [Нелюди]({% link mir/kayga-o-mire/nelyudi.md %}) - о существах Кайги, которым не подвластно Слово
+- [Удел и ярваты]({% link mir/kayga-o-mire/udel-i-yarvaty.md %}) - о сети договорённостей и морских рейдерах Кайги
