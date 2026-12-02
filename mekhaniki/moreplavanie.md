@@ -164,8 +164,7 @@ nav_order: 5
 
 ## Шпаргалка ведущего
 
-> **CAIRN SEACRAWL**  
-> BAREBONES · V0.3
+> **CAIRN SEACRAWL**
 
 ### Начало суток
 
